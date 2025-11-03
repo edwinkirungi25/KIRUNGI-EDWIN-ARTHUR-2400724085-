@@ -1,0 +1,127 @@
+/* Reset and base styles */
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #f0f8f8;
+  color: #333;
+}
+
+/* Navigation bar */
+nav {
+  background-color: #536942;
+  padding: 1rem;
+  text-align: center;
+}
+
+nav a {
+ color: white;
+ padding: 15px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: color 0.3s ease;
+}
+
+nav a:hover {
+  color: yellow;
+}
+
+/* Main image */
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  margin: 1rem auto;
+  border-radius: 8px;
+}
+
+/* Form section */
+h3, h2, h4 {
+  text-align: center;
+  color: #2e8b57;
+}
+
+#contactForm{
+  margin-left: 300px;
+}
+form, .contact-details {
+  max-width: 600px;
+  margin-left: 200px;
+  background-color: white;
+  padding: 2rem;
+  border-radius: 8px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+#names {
+  margin-left: 100px ;
+}
+label {
+  display: block;
+  text-align: center;
+  margin-top: 1rem;
+}
+
+input[type="text"],
+input[type="phonenumber"],
+input[type="radio"] {
+  width: 30%;
+  padding: 0.5rem;
+  margin-top: 0.5rem;
+  text-align: center;
+  border: 1px solid #ccc;
+  margin-left: 200px;
+  border-radius: 4px;
+}
+
+input[type="radio"] {
+  width: auto;
+  margin-left: 30px;
+}
+#genderRadios{margin-left: 200px;}
+button {
+  display: block;
+  width: 50%;
+  margin-top: 1.5rem;
+  padding: 0.75rem;
+  background-color: #536942;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  margin-left: 150px;
+}
+
+button:hover {
+  background-color: #005f61;
+}
+
+/* Contact info */
+.contact-details p {
+  margin: 0.5rem 0;
+  text-align: center;
+}
+
+/* Social media icons */
+nav:last-of-type {
+  justify-content: center;
+  gap: 1rem;
+  margin: 1rem 0;
+}
+#socialIcons{display: flex;
+margin-left: 630px;}
+#heads{color: whitesmoke;}
+#emailInfo{cursor: pointer; transition: 0.3s ease-in-out;}
+#emailInfo:hover{color: whitesmoke;}
+#phoneNumber{cursor: pointer; transition: 0.3s ease-in-out;}
+#phoneNumber:hover{color: whitesmoke;}
+
+nav:last-of-type a img {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  transition: transform 0.3s ease;
+}
+
+nav:last-of-type a img:hover {
+  transform: scale(1.1);
+}
